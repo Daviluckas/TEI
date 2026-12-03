@@ -1,3 +1,4 @@
+//a
 class Pessoa {
   String? cpf;
   String? cnpj;
@@ -36,3 +37,14 @@ class Pessoa {
     this.telefone,
     required this.senha,
   });
+  
+  //b
+  bool autenticar(String id, String senha) {
+    return this.senha == senha &&
+        (cpf == id ||
+         cnpj == id ||
+         email == id ||
+         nomeUsuario == id ||
+         telefone == id);
+  }
+}
